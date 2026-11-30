@@ -16,7 +16,11 @@
   <a href="https://marketplace.visualstudio.com/items?itemName=oak-db.oakdb">VS Code extension</a>
 </p>
 
+<div align="center">
+
 | Repository | What it is |
 |---|---|
 | [oakdb](https://github.com/oak-db/oakdb) | The engine, the CLI, the language and its language server |
 | [oakdb-vscode](https://github.com/oak-db/oakdb-vscode) | The VS Code extension for OakDB's language, [on the Marketplace](https://marketplace.visualstudio.com/items?itemName=oak-db.oakdb) |
+
+</div>
